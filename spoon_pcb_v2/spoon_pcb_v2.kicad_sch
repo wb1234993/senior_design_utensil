@@ -5339,6 +5339,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C18203147"
+			(at 177.8 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7a082fc8-3c7a-4aed-809a-88670c787533")
 		)
@@ -5654,6 +5665,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C883127"
+			(at 86.36 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "4d2c8009-e28c-4455-b9b9-1485f6a79b0b")
 		)
@@ -5803,6 +5825,17 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 193.04 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C173752"
 			(at 193.04 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -6050,6 +6083,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1590"
+			(at 147.32 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8658d994-a74c-4ef5-b800-8bd4ba954ec4")
 		)
@@ -6286,6 +6330,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C12891"
+			(at 185.42 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ff5ac519-0bbb-4aba-8e13-39cd38bcc409")
 		)
@@ -6356,6 +6411,17 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 69.85 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C173752"
 			(at 69.85 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -6514,6 +6580,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 125.73 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C12891"
 			(at 125.73 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -6761,6 +6838,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23162"
+			(at 170.18 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "baca11b6-b9c7-4f6e-98f5-6ab698f6dc5e")
 		)
@@ -6843,6 +6931,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1590"
+			(at 151.13 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1beda067-c9c6-4530-ae00-06a9b92a7a40")
 		)
@@ -6914,6 +7013,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 101.6 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 101.6 101.6 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7315,6 +7425,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23162"
+			(at 184.15 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3342efa2-3120-4dd1-ae07-db93f02c1597")
 		)
@@ -7472,6 +7593,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25803"
+			(at 92.71 124.46 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8ab6c8a0-9458-41c3-ae99-fa666f85a236")
 		)
@@ -7542,6 +7674,17 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 68.58 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C173752"
 			(at 68.58 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -7623,6 +7766,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 175.26 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23138"
+			(at 175.26 124.46 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7780,6 +7934,17 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x06, script generated"
+			(at 59.69 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C492414"
 			(at 59.69 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -7952,6 +8117,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 109.22 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
 			(at 109.22 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -8198,6 +8374,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23162"
+			(at 175.26 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2c7a3ccd-c9d2-4715-9893-bd8ad25fe66e")
 		)
@@ -8356,6 +8543,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1590"
+			(at 228.6 62.23 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "567fc00f-93cd-4752-b5c1-a1f3afd463de")
 		)
@@ -8427,6 +8625,17 @@
 			)
 		)
 		(property "Description" "RF Module, ESP32-D0WDQ6 SoC, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, onboard antenna, SMD"
+			(at 143.51 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C701341"
 			(at 143.51 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -8621,6 +8830,17 @@
 			)
 		)
 		(property "Description" "I2C/SPI, iNEMO inertial module: always-on 3D accelerometer and 3D gyroscope"
+			(at 215.9 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C481766"
 			(at 215.9 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -8980,6 +9200,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1590"
+			(at 228.6 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1336d535-0dae-4bc3-814d-7779e27e3b90")
 		)
@@ -9052,6 +9283,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 134.62 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15850"
 			(at 134.62 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -9373,6 +9615,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C263754"
+			(at 116.84 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8aa95db6-eac1-46e5-9ea9-74690ebf1ceb")
 		)
@@ -9445,6 +9698,17 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
+			(at 200.66 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C263754"
 			(at 200.66 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -9616,6 +9880,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 87.63 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f2c0fb8e-b4f7-4958-bb02-1ad9ffc33f0c")
 		)
@@ -9691,6 +9966,17 @@
 		)
 		(property "Description" "-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23"
 			(at 109.22 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15127"
+			(at 109.22 93.98 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9862,6 +10148,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1592"
+			(at 121.92 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "119a6aa1-8dac-43bb-9a10-fef32901b95c")
 		)
@@ -10013,6 +10310,17 @@
 		)
 		(property "Description" "Push button switch, generic, two pins"
 			(at 166.37 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C116501"
+			(at 166.37 45.72 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10413,6 +10721,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C51118"
+			(at 95.25 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d6ea4389-b064-43e5-a778-0e7ca111ec73")
 		)
@@ -10493,6 +10812,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 119.38 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
 			(at 119.38 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -10662,6 +10992,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C25804"
+			(at 161.29 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3be28cf5-13bc-4b4c-9d91-f003ef0b46c9")
 		)
@@ -10734,6 +11075,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 106.68 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
 			(at 106.68 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -10903,6 +11255,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C116501"
+			(at 107.95 68.58 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "43c56c96-c696-4ba3-8f38-16fe8a34d0f6")
 		)
@@ -10974,6 +11337,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 175.26 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
+			(at 175.26 55.88 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
