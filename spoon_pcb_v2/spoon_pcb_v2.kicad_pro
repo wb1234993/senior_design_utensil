@@ -596,7 +596,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "spoon_pcb_v2.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
