@@ -3615,16 +3615,6 @@
 		)
 		(uuid "d72bb067-23db-4411-9d22-32cd342d1ea6")
 	)
-	(text "inserted pmos before batt switch b/c current ratings"
-		(exclude_from_sim no)
-		(at 206.756 174.752 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "d8705bae-6287-4d3e-bcf3-d6696bedde68")
-	)
 	(text "LDO"
 		(exclude_from_sim no)
 		(at 102.616 51.562 0)
